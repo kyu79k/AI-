@@ -5,9 +5,21 @@
     </div>
     <div class="buttons">
       <div class="row">
-        <button class="btn function" @click="clear">C</button>
+        <button class="btn function">MC</button>
+        <button class="btn function">MR</button>
+        <button class="btn function">M+</button>
+        <button class="btn function">M-</button>
+      </div>
+      <div class="row">
+        <button class="btn function">%</button>
         <button class="btn function" @click="clearEntry">CE</button>
+        <button class="btn function" @click="clear">C</button>
         <button class="btn function" @click="backspace">←</button>
+      </div>
+      <div class="row">
+        <button class="btn function">1/x</button>
+        <button class="btn function">x²</button>
+        <button class="btn function">√x</button>
         <button class="btn operator" @click="handleOperator('÷')">÷</button>
       </div>
       <div class="row">
@@ -29,9 +41,10 @@
         <button class="btn operator" @click="handleOperator('+')">+</button>
       </div>
       <div class="row">
+        <button class="btn function">+/-</button>
         <button class="btn number zero" @click="appendNumber('0')">0</button>
         <button class="btn number" @click="appendDecimal">.</button>
-        <button class="btn operator" @click="calculate">=</button>
+        <button class="btn operator equals" @click="calculate">=</button>
       </div>
     </div>
   </div>
@@ -127,29 +140,36 @@ export default {
 body {
   background-color: #f0f0f0;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .calculator {
   width: 320px;
-  margin: 50px auto;
   border: 1px solid #d4d4d4;
   border-radius: 6px;
   overflow: hidden;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  background-color: #f9f9f9;
+  background-color: #ffffff;
 }
 
 .display {
-  background-color: #252525;
+  background-color: #f8f8f8;
   padding: 20px 15px;
   text-align: right;
+  border-bottom: 1px solid #d4d4d4;
 }
 
 .display-value {
   font-size: 32px;
   font-weight: normal;
-  color: #ffffff;
+  color: #000000;
   min-height: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .buttons {
@@ -160,48 +180,73 @@ body {
 
 .row {
   display: flex;
-  margin-bottom: 5px;
+  margin-bottom: 2px;
 }
 
 .btn {
   flex: 1;
-  padding: 15px;
-  font-size: 18px;
+  padding: 12px 10px;
+  font-size: 16px;
   border: 1px solid #d4d4d4;
-  border-radius: 4px;
+  border-radius: 2px;
   background-color: #ffffff;
   cursor: pointer;
-  margin: 0 2.5px;
-  transition: all 0.2s ease;
+  margin: 0 1px;
+  transition: all 0.1s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .btn:hover {
-  background-color: #e6e6e6;
+  background-color: #f0f0f0;
 }
 
 .btn:active {
-  transform: scale(0.98);
+  background-color: #e0e0e0;
+  transform: scale(0.97);
 }
 
 .operator {
-  background-color: #ff9500;
+  background-color: #0078d7;
   color: #ffffff;
-  border-color: #ff9500;
+  border-color: #0078d7;
 }
 
 .operator:hover {
-  background-color: #ffb347;
+  background-color: #106ebe;
+}
+
+.operator:active {
+  background-color: #005a9e;
 }
 
 .function {
-  background-color: #e6e6e6;
+  background-color: #f0f0f0;
+  font-size: 14px;
 }
 
 .function:hover {
-  background-color: #d4d4d4;
+  background-color: #e0e0e0;
+}
+
+.function:active {
+  background-color: #d0d0d0;
 }
 
 .zero {
   flex: 2;
+}
+
+.equals {
+  background-color: #0078d7;
+  color: #ffffff;
+  border-color: #0078d7;
+}
+
+.equals:hover {
+  background-color: #106ebe;
+}
+
+.equals:active {
+  background-color: #005a9e;
 }
 </style>
