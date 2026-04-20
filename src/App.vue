@@ -154,11 +154,11 @@ body {
   border-radius: 6px;
   overflow: hidden;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  background-color: #ffffff;
+  background-color: #f5f5f5;
 }
 
 .display {
-  background-color: #f8f8f8;
+  background-color: #ffffff;
   padding: 20px 15px;
   text-align: right;
   border-bottom: 1px solid #d4d4d4;
@@ -206,22 +206,23 @@ body {
 }
 
 .operator {
-  background-color: #0078d7;
-  color: #ffffff;
-  border-color: #0078d7;
+  background-color: #e6f7ff;
+  color: #0078d7;
+  border-color: #d4d4d4;
 }
 
 .operator:hover {
-  background-color: #106ebe;
+  background-color: #ccf0ff;
 }
 
 .operator:active {
-  background-color: #005a9e;
+  background-color: #b3e6ff;
 }
 
 .function {
   background-color: #f0f0f0;
   font-size: 14px;
+  color: #333333;
 }
 
 .function:hover {
@@ -230,6 +231,10 @@ body {
 
 .function:active {
   background-color: #d0d0d0;
+}
+
+.number {
+  font-weight: 500;
 }
 
 .zero {
