@@ -124,53 +124,81 @@ export default {
 </script>
 
 <style>
+body {
+  background-color: #f0f0f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
 .calculator {
-  width: 300px;
-  margin: 0 auto;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+  width: 320px;
+  margin: 50px auto;
+  border: 1px solid #d4d4d4;
+  border-radius: 6px;
   overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  background-color: #f9f9f9;
 }
 
 .display {
-  background-color: #f5f5f5;
-  padding: 10px;
+  background-color: #252525;
+  padding: 20px 15px;
   text-align: right;
 }
 
 .display-value {
-  font-size: 24px;
-  font-weight: bold;
+  font-size: 32px;
+  font-weight: normal;
+  color: #ffffff;
+  min-height: 40px;
 }
 
 .buttons {
   display: flex;
   flex-direction: column;
+  padding: 5px;
 }
 
 .row {
   display: flex;
+  margin-bottom: 5px;
 }
 
 .btn {
   flex: 1;
-  padding: 20px;
+  padding: 15px;
   font-size: 18px;
-  border: 1px solid #ccc;
-  background-color: #fff;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  background-color: #ffffff;
   cursor: pointer;
+  margin: 0 2.5px;
+  transition: all 0.2s ease;
 }
 
 .btn:hover {
-  background-color: #f0f0f0;
-}
-
-.operator {
   background-color: #e6e6e6;
 }
 
+.btn:active {
+  transform: scale(0.98);
+}
+
+.operator {
+  background-color: #ff9500;
+  color: #ffffff;
+  border-color: #ff9500;
+}
+
+.operator:hover {
+  background-color: #ffb347;
+}
+
 .function {
-  background-color: #f0f0f0;
+  background-color: #e6e6e6;
+}
+
+.function:hover {
+  background-color: #d4d4d4;
 }
 
 .zero {
