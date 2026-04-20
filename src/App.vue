@@ -44,7 +44,7 @@
         <button class="btn function">+/-</button>
         <button class="btn number zero" @click="appendNumber('0')">0</button>
         <button class="btn number" @click="appendDecimal">.</button>
-        <button class="btn operator equals" @click="calculate">=</button>
+        <button class="btn equals" @click="calculate">=</button>
       </div>
     </div>
   </div>
@@ -206,17 +206,17 @@ body {
 }
 
 .operator {
-  background-color: #e6f7ff;
-  color: #0078d7;
+  background-color: #ffffff;
+  color: #333333;
   border-color: #d4d4d4;
 }
 
 .operator:hover {
-  background-color: #ccf0ff;
+  background-color: #f0f0f0;
 }
 
 .operator:active {
-  background-color: #b3e6ff;
+  background-color: #e0e0e0;
 }
 
 .function {
